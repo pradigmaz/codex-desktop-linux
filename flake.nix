@@ -22,7 +22,7 @@
 
         codexDmg = pkgs.fetchurl {
           url = "https://persistent.oaistatic.com/codex-app-prod/Codex.dmg";
-          hash = "sha256-OLBug8vn5L2RjHEn6+IPsvzpvW3koQNyd2lUS/tv6dQ=";
+          hash = "sha256-ekABFktEoYdF+7M7ZVGFuo86rXMW02lcXh9t4pHt7aM=";
         };
 
         electronLibs = with pkgs; [
